@@ -6,7 +6,7 @@
 ![Release](https://img.shields.io/github/v/release/UrielCode/legiones)
 ![Issues](https://img.shields.io/github/issues/UrielCode/legiones)
 ![Último commit](https://img.shields.io/github/last-commit/UrielCode/legiones)
-![Licencia](https://img.shields.io/github/license/UrielCode/legiones)
+![Licencia](https://img.shields.io/github/license/UrielCode/legiones?cacheSeconds=60)
 
 # 🦹‍♂️ La Legión del Mal
 
